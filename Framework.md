@@ -112,7 +112,7 @@ public class HelloController {
 ```java
 @EnableWebMvc
 @Configuration
-@ComponentScan(basePackages = { "kyun.framework.hello" })
+@ComponentScan(basePackages = { "nhn.framework.hello" })
 public class WebConfig extends WebMvcConfigurerAdapter {
 
     @Override
@@ -209,17 +209,19 @@ public class WebInitializer extends AbstractAnnotationConfigDispatcherServletIni
 
 #### Tomcat Deploy & Test
 
-http://mirror.navercorp.com/apache/tomcat/tomcat-8/v8.0.36/bin/apache-tomcat-8.0.36-windows-x64.zip
-다운로드 받은 파일을 적당한 디렉토리에 압축을 푼다.  
-Eclipse Servers 뷰에서 New > Servers 를 클릭한다.
+* http://mirror.navercorp.com/apache/tomcat/tomcat-8/v8.0.36/bin/apache-tomcat-8.0.36-windows-x64.zip
 
-`Apache > Tomcat v8.0 Server` 를 선택하고 `Next` 를 클릭한다.
+* 다운로드 받은 파일을 적당한 디렉토리에 압축을 푼다.  
+
+* Eclipse Servers 뷰에서 New > Servers 를 클릭한다.
+
+* `Apache > Tomcat v8.0 Server` 를 선택하고 `Next` 를 클릭한다.
 ![](image/tomcat_install1.png)
 
-`Tomcat installation directory` 를 선택하고 `Next` 를 클릭한다.
+* `Tomcat installation directory` 를 선택하고 `Next` 를 클릭한다.
 ![](image/tomcat_install2.png)
 
-`nhn` 어플리케이션을 Add하고 `Finish` 를 클릭한다.
+* `nhn` 어플리케이션을 Add하고 `Finish` 를 클릭한다.
 ![](image/tomcat_install3.png)
 
 
@@ -270,7 +272,7 @@ DELETE | Delete | Yes
 ```java
 @Configuration
 @EnableWebMvc
-@ComponentScan(basePackages = { "kyun.framework.team.controller" }, useDefaultFilters = false, includeFilters = {
+@ComponentScan(basePackages = { "nhn.framework.team.controller" }, useDefaultFilters = false, includeFilters = {
         @Filter(Controller.class) })
 public class RestConfig extends WebMvcConfigurerAdapter {
 
