@@ -30,13 +30,7 @@
     * Plugin & Goal
     * Task
     * Dependency
-  2. Nexus 
-    * Nexus repository 
-    * snapshot & release
-  3. Jenkins 
-    * 지속적 통합(Continous Integration)
-    * Jenkins를 이용한 빌드 및 배포 
-  4. Gradle 개요
+  2. Gradle 개요
     * Plugin & Goal
     * Task
     * Dependency
