@@ -17,8 +17,8 @@
   1. 개론
   1. Socket/ServerSocket
 
-1. 테스트
-  1. [JUnit](Test)
+1. [테스트](Test)
+  1. JUnit
 
 1. [데이터베이스](JDBC)
   1. JDBC 프로그래밍
